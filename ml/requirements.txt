@@ -1,0 +1,8 @@
+numpy>=1.26,<2.2
+opencv-python-headless>=4.9
+mediapipe==0.10.18
+torch>=2.3
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pytest>=8.0
